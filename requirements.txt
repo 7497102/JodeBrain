@@ -1,0 +1,2 @@
+mujoco==4.0.1
+onnxruntime==1.32.0

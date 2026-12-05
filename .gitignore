@@ -1,0 +1,31 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Generated reports, temporary files and logs
+/output/
+/tmp/
+*.log
+# Duplicate model exports; the standalone viewer embeds its model
+/go2.glb
+/go2.usd
+/go2.usdz
+/configuration/
+# Keep only the robot model required by the simulation
+/mujoco_menagerie-main/*
+!/mujoco_menagerie-main/unitree_go2/

@@ -1,0 +1,9 @@
+<mujoco model="Jodebrain practice world">
+  <include file="mujoco_menagerie-main/unitree_go2/scene.xml"/>
+  <compiler meshdir="mujoco_menagerie-main/unitree_go2/assets"/>
+  <worldbody>
+    <site name="blue" pos="2 0 0.01" type="cylinder" size="0.18 0.01" rgba="0.1 0.3 1 1"/>
+    <site name="red" pos="2 2 0.01" type="cylinder" size="0.18 0.01" rgba="1 0.15 0.1 1"/>
+    <geom name="box" type="box" pos="1 1 0.3" size="0.25 0.25 0.3" group="5" rgba="0.8 0.6 0.2 1"/>
+  </worldbody>
+</mujoco>

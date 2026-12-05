@@ -1,0 +1,7 @@
+<mujoco model="Jodebrain jump course">
+  <include file="virtual_scene.xml"/>
+  <compiler meshdir="mujoco_menagerie-main/unitree_go2/assets"/>
+  <worldbody>
+    <geom name="hurdle" type="box" pos="0.30 0 0.025" size="0.025 0.35 0.025" group="5" rgba="0.3 0.8 0.35 1"/>
+  </worldbody>
+</mujoco>
